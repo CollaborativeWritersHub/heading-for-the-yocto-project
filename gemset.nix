@@ -25,10 +25,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "1q9nyglg36p8g45dn4bxj4982hf7b23pfn5dppj2ibx0fhfi1qxk";
+      sha256 = "0pcjjqpp29qd3h8d2xk5p65y3ik36vxc7yh39via230yyrxzxd44";
       type = "gem";
     };
-    version = "2.0.2";
+    version = "3.0.0";
   };
   asciidoctor = {
     groups = [ "default" ];
@@ -168,10 +168,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "11zc9b3nipvyw7p5fysfzhxcizl5knrvcw9imfbb5zz6kqm24kja";
+      sha256 = "0nbpy5zjskqvrpqwbb3820607608kdv10k9qi55z84i0m179ify0";
       type = "gem";
     };
-    version = "3.2.0";
+    version = "3.3.2";
   };
   logger = {
     groups = [ "default" ];
@@ -212,10 +212,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "1jnghvdrmvbpz6zlr3x0vfrzm3h8xzgpm2416s1c9h978lw8j14a";
+      sha256 = "132knfw7fg9mjcq1syqsj31lbxkgqjywj9s4ygykycjw2vbi6ki0";
       type = "gem";
     };
-    version = "3.2026.1129";
+    version = "3.2026.1229";
   };
   mini_portile2 = {
     groups = [ "default" ];
@@ -236,10 +236,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "1f4jz6yhzj7i8gl2zif4pld2plxalkf6pcbp4y3qzcacql3lbsdb";
+      sha256 = "17pakaajbdf0i17k8kaypjjz7kdig82bz7av0nxz57apfygxzybv";
       type = "gem";
     };
-    version = "1.19.7";
+    version = "1.20.0";
   };
   pdf-core = {
     groups = [ "default" ];
@@ -262,10 +262,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "0cipbx3ssgfsww7hrlll2j27b2vpcwaczqxxg614s9l5q1j5a6xz";
+      sha256 = "0jvsf95garg7pb7c704sn37csxrmx9415y3h7wq4v53fp4jnyxrs";
       type = "gem";
     };
-    version = "2.16.0";
+    version = "2.19.0";
   };
   polyglot = {
     groups = [ "default" ];
@@ -410,10 +410,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "0hninnbvqd2pn40h863lbrn9p11gvdxp928izkag5ysx8b1s5q0r";
+      sha256 = "046mc6rdj80k9zsfhx3yxqmfyvw07iqxll6rynlvic29301wf05s";
       type = "gem";
     };
-    version = "3.4.4";
+    version = "3.5.3";
   };
   rubyzip = {
     groups = [ "default" ];
